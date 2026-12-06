@@ -1,0 +1,19 @@
+# 编译产物
+build/
+*.o
+*.res
+ScreenRec.exe
+
+# 测试产物
+*.mp4
+*.mkv
+*.flv
+*.mov
+!docs/*.mp4
+
+# 编辑器/系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.log
